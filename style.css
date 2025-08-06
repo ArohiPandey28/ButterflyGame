@@ -1,0 +1,82 @@
+.box {
+    width: 50px;
+    height: 50px;
+    border-radius: 100px;
+    position: relative;
+    left: 0px;
+    top: 0px;
+    transition: all 0.3s;
+}
+
+.control {
+    width: 80px;
+    height: 80px;
+    background-color: rgba(255, 66, 120, 0.189);
+    border: 2px white solid;
+    border-radius: 10px;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: rgb(224, 75, 154);
+}
+
+img {
+    width: 60px;
+    height: 60px;
+    filter: drop-shadow(0px 0px 10px rgb(255, 255, 255));
+}
+
+.container {
+    width: 500px;
+    height: 500px;
+    background-image: url("Container.png");
+    border: solid rgb(247, 246, 246) 2px;
+    background-size: contain;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px rgb(255, 98, 198);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url("Body.jpg");
+    background-size: cover;
+    user-select: none;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.control2 {
+    display: flex;
+}
+
+#brown {
+    transform: rotate(0deg);
+}
+
+#black {
+    transform: rotate(180deg);
+}
+
+#pink {
+    transform: rotate(270deg);
+}
+
+#red {
+    transform: rotate(90deg);
+}
+
+.butterfly {
+    filter: drop-shadow(5px 5px 5px rgba(255, 66, 139, 0.668));
+    width: 40px;
+    height: 40px;
+}

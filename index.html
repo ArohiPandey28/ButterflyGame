@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="box" id="blue">
+            <img class="butterfly" src="https://img.icons8.com/?size=100&id=pmiijGGgOR0N&format=png&color=000000"
+                alt="">
+        </div>
+    </div>
+    <div class="controls">
+        <div class="control" id="pink">
+            <img src="https://img.icons8.com/?size=100&id=XHmHXMYrbnIW&format=png&color=F25081" alt="">
+        </div>
+        <div class="control2">
+            <div class="control" id="black">
+                <img src="https://img.icons8.com/?size=100&id=XHmHXMYrbnIW&format=png&color=F25081" alt="">
+            </div>
+
+            <div class="control" id="red">
+                <img src="https://img.icons8.com/?size=100&id=XHmHXMYrbnIW&format=png&color=F25081" alt="">
+            </div>
+            <div class="control" id="brown">
+                <img src="https://img.icons8.com/?size=100&id=XHmHXMYrbnIW&format=png&color=F25081" alt="">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const a = document.getElementById("blue")
+        const b = document.getElementById("brown")
+        const c = document.getElementById("black")
+        const d = document.getElementById("pink")
+        const e = document.getElementById("red")
+
+        let x = 0
+        let y = 0
+        function moveForward() {
+            if (x >= 450) {
+
+            }
+            else {
+                x = x + 20
+                a.style.left = x + "px";
+            }
+        }
+        function moveBackward() {
+
+            if (x <= 0) {
+
+            }
+            else {
+                x = x - 20
+                a.style.left = x + "px";
+
+            }
+        }
+        function moveDownward() {
+            if (y >= 450) {
+
+            }
+            else {
+                y = y + 20
+                a.style.top = y + "px";
+            }
+        }
+        function moveUpward() {
+
+            if (y <= 0) {
+
+            }
+            else {
+                y = y - 20
+                a.style.top = y + "px";
+
+            }
+        }
+        b.onclick = moveForward
+        c.onclick = moveBackward
+        d.onclick = moveUpward
+        e.onclick = moveDownward
+
+        document.addEventListener("keydown",
+            function (e) {
+                e.key.toLocaleLowerCase()
+                console.log(e.key)
+                if (e.key == "w") {
+                    moveUpward()
+                }
+                else if (e.key == "a") {
+                    moveBackward()
+                }
+                else if (e.key == "s") {
+                    moveDownward()
+                }
+                else if (e.key == "d") {
+                    moveForward()
+                } else {
+
+                }
+            }
+        )
+    </script>
+</body>
+
+</html>
